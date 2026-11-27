@@ -1,0 +1,19 @@
+{
+  "model": "LinearRegression",
+  "scikit_learn_version": "1.8.0",
+  "train_rows": 24,
+  "test_rows": 6,
+  "dataset_rows": 30,
+  "feature": "YearsExperience",
+  "target": "Salary",
+  "best_params": {
+    "fit_intercept": true,
+    "positive": true
+  },
+  "mae": 6286.453830757742,
+  "mse": 49830096.85590834,
+  "rmse": 7059.043621901506,
+  "r2": 0.9024461774180498,
+  "training_experience_min": 1.2000000000000002,
+  "training_experience_max": 10.6
+}
